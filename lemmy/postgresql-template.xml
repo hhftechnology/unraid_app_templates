@@ -11,7 +11,7 @@
   <Project>https://www.postgresql.org/</Project>
   <Overview>PostgreSQL database for Lemmy with auto-upgrade support.</Overview>
   <Category>Database</Category>
-  <Icon>https://www.postgresql.org/media/img/about/press/elephant.png</Icon>
+  <Icon>https://raw.githubusercontent.com/hhftechnology/unraid_app_templates/main/images/postgresql-template-icon.png</Icon>
   
   <Config Name="PostgreSQL Port" Target="5432" Default="5433" Mode="tcp" Description="Database port" Type="Port" Display="always" Required="true" Mask="false"/>
   <Config Name="POSTGRES_USER" Target="POSTGRES_USER" Default="lemmy" Mode="" Description="Database username" Type="Variable" Display="always" Required="true" Mask="false"/>
